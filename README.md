@@ -16,7 +16,7 @@ Takenlijst
  de klant wil een poster om hun eten te promoten
 
 ## Hoofdissues
-- [D) Klantvraag en ontwerp](https://github.com/TEAM/REPO/issues/NUMMER-D)
+- [D) Klantvraag en ontwerp] (https://github.com/samvanderheden/rco/issues/11) 
 - [E) Bouw en eerste tests](https://github.com/TEAM/REPO/issues/NUMMER-E)
 - [I) Verbetering en hertests](https://github.com/TEAM/REPO/issues/NUMMER-I)
 - [M) Uitleg en samenwerking](https://github.com/TEAM/REPO/issues/NUMMER-M)
