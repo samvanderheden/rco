@@ -13,7 +13,7 @@ Takenlijst
 # [Productnaam]
 
 ## Klantwens
-[Wie is de klant en wat wil die kunnen doen?]
+# de klant wil een poster om hun eten te promoten
 
 ## Hoofdissues
 - [D) Klantvraag en ontwerp](https://github.com/TEAM/REPO/issues/NUMMER-D)
