@@ -16,10 +16,10 @@ Takenlijst
  de klant wil een poster om hun eten te promoten
 
 ## Hoofdissues
-- [D) Klantvraag en ontwerp] (https://github.com/samvanderheden/rco/issues/11) 
-- [E) Bouw en eerste tests](https://github.com/TEAM/REPO/issues/NUMMER-E)
-- [I) Verbetering en hertests]([https://github.com/TEAM/REPO/issues/NUMMER-I](https://github.com/samvanderheden/rco/issues/14))
-- [M) Uitleg en samenwerking](https://github.com/TEAM/REPO/issues/NUMMER-M)
+- [D) Klantvraag en ontwerp] (https://github.com/samvanderheden/rco/issues/12) 
+- [E) Bouw en eerste tests](https://github.com/samvanderheden/rco/issues/13)
+- [I) Verbetering en hertests](https://github.com/TEAM/REPO/issues/NUMMER-I](https://github.com/samvanderheden/rco/issues/14 )
+- [M) Uitleg en samenwerking](https://github.com/samvanderheden/rco/issues/15)
 
 ## Zo gebruik je het
 1. [Waar begin je?]
