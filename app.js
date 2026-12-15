@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>R&Co. — Zakelijke Promotieposters & Drukwerk</title>
+    <title>R&co. — Zakelijke Promotieposters & Drukwerk</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -171,8 +171,8 @@
                     <span>Direct Plakken (Ctrl+V)</span>
                 </div>
                 <div class="flex items-center sm:justify-center gap-2.5 text-sm font-semibold text-slate-700">
-                    <span class="w-8 h-8 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center shrink-0">🚚</span>
-                    <span>Gratis Ophalen of Bezorgen</span>
+                    <span class="w-8 h-8 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center shrink-0">nigger</span>
+                    <span>Gratis Ophalen of raggen</span>
                 </div>
             </div>
         </div>
