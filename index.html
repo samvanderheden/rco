@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>R&Co. — Zakelijke Promotieposters & Drukwerk</title>
+    <title>R&co. — Zakelijke Promotieposters & Drukwerk</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -140,7 +140,7 @@
 
             <!-- Subtitel -->
             <p class="animate-fade-up-delay-2 mt-6 text-base sm:text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed">
-                Kies het ideale posterformaat, plak direct je eigen ontwerp (<kbd class="px-2 py-0.5 text-xs font-semibold bg-slate-100 border border-slate-300 rounded-md">Ctrl+V</kbd>) of laat voordelig een unieke poster genereren met AI. Wij drukken op hoogwaardig materiaal en leveren op locatie.
+                Kies het ideale posterformaat en plak direct je eigen ontwerp (<kbd class="px-2 py-0.5 text-xs font-semibold bg-slate-100 border border-slate-300 rounded-md">Ctrl+V</kbd>) of upload een bestand. Wij drukken op hoogwaardig materiaal en leveren op locatie.
             </p>
 
             <!-- CTA Knoppen -->
@@ -167,12 +167,12 @@
                     <span>Weerbestendig Blueback</span>
                 </div>
                 <div class="flex items-center sm:justify-center gap-2.5 text-sm font-semibold text-slate-700">
-                    <span class="w-8 h-8 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0">🤖</span>
-                    <span>AI-Ontwerp vanaf € 5,-</span>
+                    <span class="w-8 h-8 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0">📋</span>
+                    <span>Direct Plakken (Ctrl+V)</span>
                 </div>
                 <div class="flex items-center sm:justify-center gap-2.5 text-sm font-semibold text-slate-700">
-                    <span class="w-8 h-8 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center shrink-0">🚚</span>
-                    <span>Gratis Ophalen of Bezorgen</span>
+                    <span class="w-8 h-8 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center shrink-0">nigger</span>
+                    <span>Gratis Ophalen of raggen</span>
                 </div>
             </div>
         </div>
@@ -233,7 +233,7 @@
                             Stap 2 • Interactieve Poster Studio
                         </div>
                         <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Maak hier jouw bedrijfsposter</h2>
-                        <p class="text-slate-600 mt-1.5">Plak je eigen ontwerp of laat onze AI voordelig een zakelijke poster voor je genereren.</p>
+                        <p class="text-slate-600 mt-1.5">Upload je eigen ontwerp of plak een afbeelding direct vanaf je klembord met Ctrl+V.</p>
                     </div>
                     <div class="bg-slate-50 border border-slate-200 rounded-2xl px-5 py-3.5 shrink-0">
                         <span class="text-xs font-semibold text-slate-500 block">Gekozen drukformaat:</span>
@@ -243,35 +243,9 @@
 
                 <!-- 2-Koloms Studio Layout -->
                 <div class="mt-8 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
-                    <!-- Linkerkolom: Keuze Scenario 1 of Scenario 2 + Opties (7 kolommen) -->
+                    <!-- Linkerkolom: Eigen foto uploaden + Opties (7 kolommen) -->
                     <div class="lg:col-span-7 space-y-6">
-                        <!-- Scenario Selector Tabs -->
-                        <div>
-                            <label class="block text-sm font-bold text-slate-800 mb-3">Kies hoe je de poster wilt maken:</label>
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                                <!-- Scenario 1 Knop (Duurder: + €15) -->
-                                <button type="button" id="tab-upload-btn" onclick="switchDesignMode('upload')" class="text-left p-4 rounded-2xl border-2 border-blue-600 bg-blue-50/70 shadow-sm transition-all relative cursor-pointer">
-                                    <div class="flex items-center justify-between mb-1.5">
-                                        <span class="text-xs font-bold uppercase tracking-wider text-blue-700 bg-blue-100 px-2.5 py-0.5 rounded-full">Scenario 1</span>
-                                        <span class="text-sm font-extrabold text-amber-700 bg-amber-100 px-2.5 py-0.5 rounded-lg">+ € 15,00</span>
-                                    </div>
-                                    <h3 class="font-bold text-slate-900 text-base">Eigen Foto Plakken</h3>
-                                    <p class="text-xs text-slate-600 mt-1">Upload een bestand of plak direct met <kbd class="px-1.5 py-0.5 bg-white border border-slate-300 rounded text-[11px] font-semibold">Ctrl+V</kbd>. Inclusief handmatige drukwerk-controle.</p>
-                                </button>
-
-                                <!-- Scenario 2 Knop (Voordeliger: + €5) -->
-                                <button type="button" id="tab-ai-btn" onclick="switchDesignMode('ai')" class="text-left p-4 rounded-2xl border-2 border-slate-200 bg-white hover:border-slate-300 transition-all relative cursor-pointer">
-                                    <div class="flex items-center justify-between mb-1.5">
-                                        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-100 px-2.5 py-0.5 rounded-full">Scenario 2 • Voordelig</span>
-                                        <span class="text-sm font-extrabold text-emerald-700 bg-emerald-100 px-2.5 py-0.5 rounded-lg">+ € 5,00</span>
-                                    </div>
-                                    <h3 class="font-bold text-slate-900 text-base">AI Poster Generator</h3>
-                                    <p class="text-xs text-slate-600 mt-1">Bespaar € 10,- en laat onze AI direct een professionele actieposter maken op basis van jouw tekst.</p>
-                                </button>
-                            </div>
-                        </div>
-
-                        <!-- Paneel Scenario 1: Eigen foto uploaden of Ctrl+V plakken -->
+                        <!-- Eigen foto uploaden of Ctrl+V plakken -->
                         <div id="panel-upload" class="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-4">
                             <div class="flex items-center justify-between">
                                 <h4 class="font-bold text-slate-900">Upload of plak jouw afbeelding</h4>
@@ -288,33 +262,6 @@
                                 <span class="text-xs text-slate-500 mt-1">Ondersteunt PNG, JPG en WEBP in hoge resolutie</span>
                                 <input id="poster-file-input" type="file" accept="image/*" class="hidden" onchange="handleFileUpload(event)">
                             </label>
-                        </div>
-
-                        <!-- Paneel Scenario 2: AI Poster Maken via Prompt -->
-                        <div id="panel-ai" class="hidden p-6 rounded-2xl bg-emerald-50/50 border border-emerald-200 space-y-4">
-                            <div class="flex items-center justify-between">
-                                <h4 class="font-bold text-slate-900">Beschrijf je gewenste AI-poster</h4>
-                                <span class="text-xs font-bold text-emerald-700 bg-emerald-100 px-2.5 py-1 rounded-full">€ 10,- goedkoper dan eigen foto</span>
-                            </div>
-
-                            <div>
-                                <textarea id="ai-prompt-input" rows="3" placeholder="Bijv. Zomeruitverkoop 50% korting op alle collecties, moderne stijl met krachtige kleuren..." class="w-full rounded-xl border border-slate-300 bg-white p-3.5 text-sm text-slate-900 focus:border-emerald-600 focus:ring-2 focus:ring-emerald-200 outline-none"></textarea>
-                            </div>
-
-                            <!-- Snelle voorbeelden -->
-                            <div class="flex flex-wrap gap-2">
-                                <span class="text-xs font-semibold text-slate-500 py-1">Voorbeelden:</span>
-                                <button type="button" onclick="fillPrompt('Grote Zomer Uitverkoop - Tot 50% Korting in onze winkel')" class="text-xs bg-white hover:bg-emerald-100 text-slate-700 border border-slate-200 px-2.5 py-1 rounded-lg transition-colors cursor-pointer">Zomer Uitverkoop</button>
-                                <button type="button" onclick="fillPrompt('Ambachtelijke Bakkerij - Verse Broodjes & Koffie Special')" class="text-xs bg-white hover:bg-emerald-100 text-slate-700 border border-slate-200 px-2.5 py-1 rounded-lg transition-colors cursor-pointer">Bakkerij Actie</button>
-                                <button type="button" onclick="fillPrompt('Nieuwe Sportschool Opening - Gratis Proefweek Aanmelden')" class="text-xs bg-white hover:bg-emerald-100 text-slate-700 border border-slate-200 px-2.5 py-1 rounded-lg transition-colors cursor-pointer">Sportschool Opening</button>
-                            </div>
-
-                            <button type="button" onclick="generateAIPoster()" class="w-full py-3.5 px-5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
-                                </svg>
-                                <span>Genereer AI Poster (+ € 5,00)</span>
-                            </button>
                         </div>
 
                         <!-- Optionele actietekst balk op de poster -->
@@ -341,8 +288,8 @@
                                 <span id="price-base-val" class="font-semibold text-white">€ 24,50</span>
                             </div>
                             <div class="flex justify-between text-sm text-slate-300">
-                                <span id="price-method-label">Ontwerpmethode (Eigen foto plakken):</span>
-                                <span id="price-method-val" class="font-semibold text-amber-400">+ € 15,00</span>
+                                <span id="price-method-label">Drukwerk-opmaak &amp; controle:</span>
+                                <span id="price-method-val" class="font-semibold text-blue-400">+ € 15,00</span>
                             </div>
                             <div class="flex justify-between text-sm text-slate-300">
                                 <span id="price-delivery-label">Levering (Ophalen bij R&amp;Co.):</span>
@@ -373,7 +320,7 @@
                                         </svg>
                                     </div>
                                     <p class="font-bold text-slate-800 text-base">Jouw poster verschijnt hier</p>
-                                    <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">Upload een bestand, druk op <strong>Ctrl+V</strong> of genereer een AI-poster aan de linkerkant.</p>
+                                    <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">Upload een bestand of druk op <strong>Ctrl+V</strong> aan de linkerkant om je ontwerp te plaatsen.</p>
                                 </div>
 
                                 <!-- Geplaatste afbeelding -->
@@ -382,13 +329,6 @@
                                 <!-- Optionele actietekst banner onderaan de poster -->
                                 <div id="poster-preview-banner" class="hidden absolute bottom-4 left-4 right-4 bg-slate-900/90 backdrop-blur-xs text-white px-4 py-3 rounded-xl text-center shadow-lg">
                                     <span id="poster-preview-banner-text" class="text-xs sm:text-sm font-extrabold tracking-wide uppercase"></span>
-                                </div>
-
-                                <!-- AI Laad-overlay -->
-                                <div id="poster-ai-loading" class="hidden absolute inset-0 bg-white/90 backdrop-blur-xs flex flex-col items-center justify-center p-6 text-center z-10">
-                                    <div class="w-10 h-10 border-4 border-emerald-600 border-t-transparent rounded-full animate-spin mb-3"></div>
-                                    <p class="text-sm font-bold text-slate-900">AI ontwerpt jouw poster...</p>
-                                    <p class="text-xs text-slate-500 mt-1">Kleuren en typografie worden samengesteld</p>
                                 </div>
                             </div>
 
@@ -529,6 +469,9 @@
                     </div>
                 </div>
                 <button type="button" onclick="editAccount()" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold transition-colors cursor-pointer self-start sm:self-center">
+                    Gegevens Wijzigen
+                </button>
+            </div>
             <div class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
                     <span class="text-xs font-semibold text-slate-500 block">Gekozen Leverwijze</span>
@@ -701,7 +644,6 @@
         // Globale statusvariabelen
         let currentIndex = 0;
         let selectedFormatObj = posterFormaten[0];
-        let designMode = 'upload'; // 'upload' (+ €15) of 'ai' (+ €5)
         let currentPosterDataUrl = '';
         let currentAccount = null;
 
@@ -812,65 +754,25 @@
             renderCarousel();
             updatePricing();
 
-            showToast(`${found.title} geselecteerd! Ontwerp hieronder je poster.`);
             document.getElementById('poster-studio').scrollIntoView({ behavior: 'smooth' });
+            showToast(`${found.title} geselecteerd!`);
         }
 
-        // 4. Poster Ontwerp Studio (Scenario 1: Upload / Ctrl+V vs Scenario 2: AI)
-        function switchDesignMode(mode) {
-            designMode = mode;
-            const uploadTab = document.getElementById('tab-upload-btn');
-            const aiTab = document.getElementById('tab-ai-btn');
-            const uploadPanel = document.getElementById('panel-upload');
-            const aiPanel = document.getElementById('panel-ai');
-
-            if (mode === 'upload') {
-                uploadTab.className = 'text-left p-4 rounded-2xl border-2 border-blue-600 bg-blue-50/70 shadow-sm transition-all relative cursor-pointer';
-                aiTab.className = 'text-left p-4 rounded-2xl border-2 border-slate-200 bg-white hover:border-slate-300 transition-all relative cursor-pointer';
-                uploadPanel.classList.remove('hidden');
-                aiPanel.classList.add('hidden');
-            } else {
-                aiTab.className = 'text-left p-4 rounded-2xl border-2 border-emerald-600 bg-emerald-50/70 shadow-sm transition-all relative cursor-pointer';
-                uploadTab.className = 'text-left p-4 rounded-2xl border-2 border-slate-200 bg-white hover:border-slate-300 transition-all relative cursor-pointer';
-                aiPanel.classList.remove('hidden');
-                uploadPanel.classList.add('hidden');
-            }
-
-            updatePricing();
-        }
-
-        function applyImageToPoster(dataUrl, sourceLabel) {
-            currentPosterDataUrl = dataUrl;
-            const imgEl = document.getElementById('poster-preview-img');
-            const emptyEl = document.getElementById('poster-empty-state');
-            const frameEl = document.getElementById('poster-preview-frame');
-
-            imgEl.src = dataUrl;
-            imgEl.classList.remove('hidden');
-            emptyEl.classList.add('hidden');
-            frameEl.classList.remove('border-dashed', 'border-slate-300');
-            frameEl.classList.add('border-solid', 'border-blue-500');
-
-            setElementText('preview-badge', `${selectedFormatObj.title.split(' ')[0]} • ${sourceLabel}`);
-        }
-
-        // Bestand kiezen via verkenner
+        // 4. Poster Studio: Eigen foto uploaden of Ctrl+V plakken
         function handleFileUpload(event) {
-            const file = event.target.files?.[0];
+            const file = event.target.files[0];
             if (!file) return;
-
             const reader = new FileReader();
             reader.onload = function(e) {
-                switchDesignMode('upload');
                 applyImageToPoster(e.target.result, 'Eigen Foto');
-                showToast('Eigen foto op de poster geplaatst!');
+                showToast('Afbeelding op de poster geplaatst!');
             };
             reader.readAsDataURL(file);
         }
 
-        // Plakken met Ctrl+V overal op de pagina
-        window.addEventListener('paste', function(event) {
-            const items = event.clipboardData?.items;
+        // Plakken via Ctrl+V / Cmd+V overal op de pagina
+        document.addEventListener('paste', function(event) {
+            const items = (event.clipboardData || event.originalEvent?.clipboardData)?.items;
             if (!items) return;
 
             for (let i = 0; i < items.length; i++) {
@@ -878,10 +780,9 @@
                     const blob = items[i].getAsFile();
                     const reader = new FileReader();
                     reader.onload = function(e) {
-                        switchDesignMode('upload');
-                        applyImageToPoster(e.target.result, 'Eigen Foto');
-                        showToast('Afbeelding geplakt met Ctrl+V!');
+                        applyImageToPoster(e.target.result, 'Geplakte Foto (Ctrl+V)');
                         document.getElementById('poster-studio').scrollIntoView({ behavior: 'smooth' });
+                        showToast('Afbeelding geplakt op de poster!');
                     };
                     reader.readAsDataURL(blob);
                     break;
@@ -889,126 +790,37 @@
             }
         });
 
+        function applyImageToPoster(dataUrl, sourceLabel) {
+            currentPosterDataUrl = dataUrl;
+            const imgEl = document.getElementById('poster-preview-img');
+            const emptyState = document.getElementById('poster-empty-state');
+            const frame = document.getElementById('poster-preview-frame');
+
+            imgEl.src = dataUrl;
+            imgEl.classList.remove('hidden');
+            emptyState.classList.add('hidden');
+            frame.classList.remove('border-dashed', 'border-slate-300');
+            frame.classList.add('border-solid', 'border-slate-900');
+
+            setElementText('preview-badge', `${selectedFormatObj.title.split(' ')[0]} • ${sourceLabel}`);
+        }
+
         function clearPosterImage() {
             currentPosterDataUrl = '';
             const imgEl = document.getElementById('poster-preview-img');
-            const emptyEl = document.getElementById('poster-empty-state');
-            const frameEl = document.getElementById('poster-preview-frame');
+            const emptyState = document.getElementById('poster-empty-state');
+            const frame = document.getElementById('poster-preview-frame');
+            const fileInput = document.getElementById('poster-file-input');
 
             imgEl.src = '';
             imgEl.classList.add('hidden');
-            emptyEl.classList.remove('hidden');
-            frameEl.classList.add('border-dashed', 'border-slate-300');
-            frameEl.classList.remove('border-solid', 'border-blue-500');
-            document.getElementById('poster-file-input').value = '';
-            showToast('Posterafbeelding gewist.');
-        }
+            emptyState.classList.remove('hidden');
+            frame.classList.add('border-dashed', 'border-slate-300');
+            frame.classList.remove('border-solid', 'border-slate-900');
+            if (fileInput) fileInput.value = '';
 
-        // Scenario 2: AI Poster Generator
-        function fillPrompt(text) {
-            document.getElementById('ai-prompt-input').value = text;
-        }
-
-        function generateAIPoster() {
-            const promptText = document.getElementById('ai-prompt-input').value.trim();
-            if (!promptText) {
-                showToast('Typ eerst een korte beschrijving voor de AI-poster.');
-                document.getElementById('ai-prompt-input').focus();
-                return;
-            }
-
-            const loadingEl = document.getElementById('poster-ai-loading');
-            loadingEl.classList.remove('hidden');
-
-            // Genereer een hoogwaardig grafisch AI-posterontwerp op een canvas op basis van de prompt
-            setTimeout(() => {
-                const canvas = document.createElement('canvas');
-                canvas.width = 900;
-                canvas.height = 1200;
-                const ctx = canvas.getContext('2d');
-
-                // Kies kleurenpalet op basis van trefwoorden in de prompt
-                const lower = promptText.toLowerCase();
-                let color1 = '#0f172a', color2 = '#2563eb', accent = '#38bdf8';
-                if (lower.includes('bakker') || lower.includes('warm') || lower.includes('goud') || lower.includes('koffie')) {
-                    color1 = '#451a03'; color2 = '#b45309'; accent = '#fbbf24';
-                } else if (lower.includes('zomer') || lower.includes('uitverkoop') || lower.includes('korting') || lower.includes('actie')) {
-                    color1 = '#1e1b4b'; color2 = '#e11d48'; accent = '#fda4af';
-                } else if (lower.includes('sport') || lower.includes('fris') || lower.includes('groen') || lower.includes('duurzaam')) {
-                    color1 = '#064e3b'; color2 = '#059669'; accent = '#6ee7b7';
-                }
-
-                // Achtergrond verloop
-                const grad = ctx.createLinearGradient(0, 0, canvas.width, canvas.height);
-                grad.addColorStop(0, color1);
-                grad.addColorStop(1, color2);
-                ctx.fillStyle = grad;
-                ctx.fillRect(0, 0, canvas.width, canvas.height);
-
-                // Abstracte moderne geometrische vormen
-                ctx.fillStyle = 'rgba(255, 255, 255, 0.07)';
-                ctx.beginPath();
-                ctx.arc(720, 260, 320, 0, Math.PI * 2);
-                ctx.fill();
-
-                ctx.fillStyle = accent;
-                ctx.globalAlpha = 0.22;
-                ctx.beginPath();
-                ctx.arc(180, 960, 280, 0, Math.PI * 2);
-                ctx.fill();
-                ctx.globalAlpha = 1.0;
-
-                // Strakke kaderlijn
-                ctx.strokeStyle = 'rgba(255,255,255,0.25)';
-                ctx.lineWidth = 4;
-                ctx.strokeRect(55, 55, canvas.width - 110, canvas.height - 110);
-
-                // AI Badge bovenaan
-                ctx.fillStyle = 'rgba(255,255,255,0.15)';
-                ctx.fillRect(100, 110, 290, 44);
-                ctx.fillStyle = '#ffffff';
-                ctx.font = 'bold 20px Inter, sans-serif';
-                ctx.fillText('R&CO AI DESIGN STUDIO', 122, 139);
-
-                // Hoofdkop op basis van de prompt (netjes afgebroken over regels)
-                ctx.fillStyle = '#ffffff';
-                ctx.font = 'bold 54px Inter, sans-serif';
-                const words = promptText.toUpperCase().split(' ');
-                let line = '';
-                let y = 380;
-                let lineCount = 0;
-
-                for (let n = 0; n < words.length; n++) {
-                    const testLine = line + words[n] + ' ';
-                    if (ctx.measureText(testLine).width > 700 && n > 0) {
-                        ctx.fillText(line.trim(), 100, y);
-                        line = words[n] + ' ';
-                        y += 72;
-                        lineCount++;
-                        if (lineCount >= 5) break;
-                    } else {
-                        line = testLine;
-                    }
-                }
-                if (lineCount < 5) {
-                    ctx.fillText(line.trim(), 100, y);
-                }
-
-                // Accentlijn onder titel
-                ctx.fillStyle = accent;
-                ctx.fillRect(100, y + 45, 160, 10);
-
-                // Subtekst onderaan
-                ctx.fillStyle = 'rgba(255,255,255,0.85)';
-                ctx.font = '500 26px Inter, sans-serif';
-                ctx.fillText('PROFESSIONEEL ZAKELIJK DRUKWERK • R&CO.', 100, 1060);
-
-                const aiDataUrl = canvas.toDataURL('image/png');
-                loadingEl.classList.add('hidden');
-                switchDesignMode('ai');
-                applyImageToPoster(aiDataUrl, 'AI Ontwerp');
-                showToast('AI-poster succesvol gegenereerd!');
-            }, 900);
+            setElementText('preview-badge', `${selectedFormatObj.title.split(' ')[0]} • Voorbeeld`);
+            showToast('Poster leeggemaakt.');
         }
 
         // Actietekst op poster live bijwerken
@@ -1130,7 +942,7 @@
         // 6. Live Prijscalculator bijwerken
         function updatePricing() {
             const basePrice = selectedFormatObj.numericPrice;
-            const designCost = designMode === 'upload' ? 15.00 : 5.00;
+            const designCost = 15.00;
             const deliveryCost = (currentAccount && currentAccount.method === 'delivery') ? 10.00 : 0.00;
             const total = basePrice + designCost + deliveryCost;
 
@@ -1139,17 +951,8 @@
             setElementText('price-base-label', `Basisprijs ${selectedFormatObj.title} (25 stuks):`);
             setElementText('price-base-val', formatEuro(basePrice));
 
-            setElementText(
-                'price-method-label',
-                designMode === 'upload'
-                    ? 'Ontwerpmethode (Eigen foto plakken):'
-                    : 'Ontwerpmethode (AI Poster Generator):'
-            );
-            setElementText(
-                'price-method-val',
-                `+ ${formatEuro(designCost)}`,
-                designMode === 'upload' ? 'font-semibold text-amber-400' : 'font-semibold text-emerald-400'
-            );
+            setElementText('price-method-label', 'Drukwerk-opmaak & controle:');
+            setElementText('price-method-val', `+ ${formatEuro(designCost)}`, 'font-semibold text-blue-400');
 
             setElementText(
                 'price-delivery-label',
@@ -1166,8 +969,7 @@
 
             // Update badge op preview als er al een afbeelding staat
             if (currentPosterDataUrl) {
-                const sourceText = designMode === 'upload' ? 'Eigen Foto' : 'AI Ontwerp';
-                setElementText('preview-badge', `${selectedFormatObj.title.split(' ')[0]} • ${sourceText}`);
+                setElementText('preview-badge', `${selectedFormatObj.title.split(' ')[0]} • Eigen Foto`);
             }
         }
 
@@ -1183,9 +985,9 @@
 
         // Controleer poster + account en open verzendoverzicht
         function submitPosterOrder() {
-            // 1. Controleer of er een posterafbeelding is geplakt of met AI is gemaakt
+            // 1. Controleer of er een posterafbeelding is geplakt of geüpload
             if (!currentPosterDataUrl) {
-                showToast("Plak eerst een foto (Ctrl+V) of genereer een AI-poster voordat je verstuurt.");
+                showToast("Upload eerst een foto of plak er een met Ctrl+V voordat je verstuurt.");
                 document.getElementById("poster-studio").scrollIntoView({ behavior: "smooth" });
                 return;
             }
@@ -1199,14 +1001,12 @@
 
             // 3. Bereken de exacte prijzen
             const basePrice = selectedFormatObj.numericPrice;
-            const designCost = designMode === 'upload' ? 15.00 : 5.00;
+            const designCost = 15.00;
             const deliveryCost = currentAccount.method === 'delivery' ? 10.00 : 0.00;
             const total = basePrice + designCost + deliveryCost;
             const formatEuro = (num) => '€ ' + num.toFixed(2).replace('.', ',');
 
-            const methodDescription = designMode === 'upload'
-                ? 'Eigen foto geplakt/geüpload (+ € 15,00)'
-                : 'AI Poster Generator (+ € 5,00)';
+            const methodDescription = 'Eigen foto geplakt/geüpload (+ € 15,00)';
             const bannerText = document.getElementById('poster-overlay-text').value.trim();
             const importantNotes = document.getElementById('poster-important-notes').value.trim();
 
