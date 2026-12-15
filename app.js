@@ -74,7 +74,7 @@
         }
     </style>
 </head>
-<body class="antialiased selection:bg-blue-600 selection:text-white">
+<body class="antialiased selection:bg-blue-601 selection:text-white">
 
     <!-- Navigatiebalk -->
     <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
