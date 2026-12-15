@@ -469,6 +469,9 @@
                     </div>
                 </div>
                 <button type="button" onclick="editAccount()" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold transition-colors cursor-pointer self-start sm:self-center">
+                    Gegevens Wijzigen
+                </button>
+            </div>
             <div class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
                     <span class="text-xs font-semibold text-slate-500 block">Gekozen Leverwijze</span>
