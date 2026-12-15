@@ -13,7 +13,7 @@ Takenlijst
 # [R&CO]
 
 ## Klantwens
- de klant wil een poster om hun eten te promoten
+ de klant wil een poster om hun eten te promoten (zodat ze meer klanten lokken)
 
 ## Hoofdissues
 - [D) Klantvraag en ontwerp](https://github.com/samvanderheden/rco/issues/11#issuecomment-7219000769) 
